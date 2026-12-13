@@ -1,0 +1,459 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="l73_6482" xml:space="preserve"><value>Tinh Hồ Cung Giam Công</value></data>
+  <data name="l73_6483" xml:space="preserve"><value>Huyết Diễm Thị Vệ</value></data>
+  <data name="l73_6476" xml:space="preserve"><value>Phi Hồng Đảo Tu La Sứ</value></data>
+  <data name="l73_6475" xml:space="preserve"><value>Biến Dị Thủy Thủ Trường</value></data>
+  <data name="l73_6479" xml:space="preserve"><value>Tử Vân Cung Thích Khách</value></data>
+  <data name="l73_6478" xml:space="preserve"><value>Hải Đạo Phục Kích Giả</value></data>
+  <data name="l73_6326" xml:space="preserve"><value>Hổ Sa</value></data>
+  <data name="l73_6330" xml:space="preserve"><value>Tam Tinh Mĩ Nhân Nhiêm</value></data>
+  <data name="l73_6264" xml:space="preserve"><value>Bạch Sa Bang Lâu La</value></data>
+  <data name="l73_6265" xml:space="preserve"><value>Bạch Sa Bang Tiếu Trường</value></data>
+  <data name="l73_6266" xml:space="preserve"><value>Bạch Sa Bang Tuần La Binh</value></data>
+  <data name="l73_6267" xml:space="preserve"><value>Hải Thuyền Pháo Thủ</value></data>
+  <data name="l73_6268" xml:space="preserve"><value>A Tu La Phong Thủy Sư</value></data>
+  <data name="l73_6271" xml:space="preserve"><value>Hắc Đầu Chương Ngư</value></data>
+  <data name="l73_6273" xml:space="preserve"><value>Độc Thủy Ma</value></data>
+  <data name="l73_6272" xml:space="preserve"><value>Thất Tinh Chương Ngư Vương</value></data>
+  <data name="l70_5109" xml:space="preserve"><value>Kiều Thọ</value></data>
+  <data name="l70_5110" xml:space="preserve"><value>Mai Lộc Tử</value></data>
+  <data name="l70_5098" xml:space="preserve"><value>Trấn Long Đình Thủ Vệ</value></data>
+  <data name="l70_5095" xml:space="preserve"><value>Tân Thìn Tử Tân Binh</value></data>
+  <data name="l70_5094" xml:space="preserve"><value>Dạ Hành Sơn Quỷ</value></data>
+  <data name="l70_5097" xml:space="preserve"><value>Lục Bào Chân Truyền Đệ Tử</value></data>
+  <data name="l70_5096" xml:space="preserve"><value>Đường Thạch Tân Binh</value></data>
+  <data name="l70_5093" xml:space="preserve"><value>Điền Biên Độc Đăng</value></data>
+  <data name="l70_6435" xml:space="preserve"><value>A Tu La Viện Quân Đầu Mục</value></data>
+  <data name="l70_6436" xml:space="preserve"><value>A Tu La Viện Quân</value></data>
+  <data name="l75_6406" xml:space="preserve"><value>Hoành Hành Giả</value></data>
+  <data name="l72_6458" xml:space="preserve"><value>Liệt Diễm Tu La Đội Trưởng</value></data>
+  <data name="l72_6459" xml:space="preserve"><value>Tu La Đội Trưởng Cân Ban</value></data>
+  <data name="l72_6444" xml:space="preserve"><value>Hồng Đính Giáo Đầu</value></data>
+  <data name="l72_6348" xml:space="preserve"><value>Đồng Gia Đảo Đệ Tử [A Tu La Khôi Lỗi]</value></data>
+  <data name="l72_6349" xml:space="preserve"><value>Sa Ngư Tuần Dưỡng Sư</value></data>
+  <data name="l72_6256" xml:space="preserve"><value>Tiễn Ngư Quái</value></data>
+  <data name="l72_6254" xml:space="preserve"><value>Thánh Hỏa Ma Tương</value></data>
+  <data name="l72_6255" xml:space="preserve"><value>Tu La Sử Đồ</value></data>
+  <data name="l72_6258" xml:space="preserve"><value>Thiết Tán Môn Đồ</value></data>
+  <data name="l72_6259" xml:space="preserve"><value>Phục Ngưu Đảo Khôi Lỗi Đệ Tử</value></data>
+  <data name="l72_6260" xml:space="preserve"><value>Huyền Thủy Tinh Quái</value></data>
+  <data name="l72_6263" xml:space="preserve"><value>Thiết Tán Đạo Nhân</value></data>
+  <data name="l72_6262" xml:space="preserve"><value>Phiền Lượng</value></data>
+  <data name="l72_6221" xml:space="preserve"><value>Thành Niên Hải Giao</value></data>
+  <data name="l72_6294" xml:space="preserve"><value>Đồng Gia Đảo Tu La Sử</value></data>
+  <data name="l72_6295" xml:space="preserve"><value>Lam Bối Cứ Xỉ Sa</value></data>
+  <data name="l72_6292" xml:space="preserve"><value>Đồng Gia Đảo Đệ Tử</value></data>
+  <data name="l72_6293" xml:space="preserve"><value>Đồng Gia Điện Đệ Tử</value></data>
+  <data name="l49_4429" xml:space="preserve"><value>Hỏa Xà</value></data>
+  <data name="l49_4428" xml:space="preserve"><value>Lão Mãnh Hổ</value></data>
+  <data name="l49_4430" xml:space="preserve"><value>Lưỡng Đầu Hỏa Xà</value></data>
+  <data name="l49_4431" xml:space="preserve"><value>Xích Thân Nữ Quỷ</value></data>
+  <data name="l49_4432" xml:space="preserve"><value>Xích Thân Nữ Ma</value></data>
+  <data name="l49_4433" xml:space="preserve"><value>Lục Thụ Quỷ Linh</value></data>
+  <data name="l49_4434" xml:space="preserve"><value>Độc Tri Chu</value></data>
+  <data name="l49_4549" xml:space="preserve"><value>Ngân Anh Lục Thụ Quỷ Linh</value></data>
+  <data name="l71_6465" xml:space="preserve"><value>Hải Đảo Dã Trư</value></data>
+  <data name="l71_6466" xml:space="preserve"><value>Gia Lâm Thử</value></data>
+  <data name="l71_6460" xml:space="preserve"><value>Đồng Gia Đảo Giáo Tịch</value></data>
+  <data name="l71_6461" xml:space="preserve"><value>Tu La Quân Đầu Lĩnh</value></data>
+  <data name="l71_6468" xml:space="preserve"><value>Thần Bí Kiếm Khách</value></data>
+  <data name="l71_6445" xml:space="preserve"><value>Giáo Đầu Cân Ban</value></data>
+  <data name="l71_6471" xml:space="preserve"><value>Hải Thần Thị Vệ</value></data>
+  <data name="l71_6452" xml:space="preserve"><value>Ám Ảnh Thần Tiễn Thủ</value></data>
+  <data name="l71_6451" xml:space="preserve"><value>Tà Ác Giao Nhân Đội Trưởng</value></data>
+  <data name="l71_6249" xml:space="preserve"><value>Thiết Lân Giao Nhân</value></data>
+  <data name="l71_6251" xml:space="preserve"><value>Lam Quang Điện Man</value></data>
+  <data name="l71_6250" xml:space="preserve"><value>Kim Phát Giao Nhân</value></data>
+  <data name="l71_6253" xml:space="preserve"><value>Thánh Hỏa Thủ Hộ</value></data>
+  <data name="l71_6252" xml:space="preserve"><value>Thánh Hỏa Khán Thủ Giả</value></data>
+  <data name="l71_6277" xml:space="preserve"><value>Giao Nhân Tu La Sử</value></data>
+  <data name="l71_6222" xml:space="preserve"><value>Cuồng Loạn Giao Nhân</value></data>
+  <data name="l71_6223" xml:space="preserve"><value>Hư Nhược Giao Nhân</value></data>
+  <data name="l71_6220" xml:space="preserve"><value>Hải Thỏ Loa</value></data>
+  <data name="l71_6215" xml:space="preserve"><value>Cứ Xỉ Sa</value></data>
+  <data name="l71_6214" xml:space="preserve"><value>Thiết Xác Hải Quy</value></data>
+  <data name="l71_6217" xml:space="preserve"><value>Cự Kiềm Giải</value></data>
+  <data name="l71_6216" xml:space="preserve"><value>Cương Kỳ Cứ Xỉ Sa</value></data>
+  <data name="l71_6213" xml:space="preserve"><value>Ấu Niên Hải Giao</value></data>
+  <data name="l71_6219" xml:space="preserve"><value>Lam Quyển Chương Ngư</value></data>
+  <data name="l71_6218" xml:space="preserve"><value>Long Ngư</value></data>
+  <data name="l48_4426" xml:space="preserve"><value>Tiểu Mãnh Hổ</value></data>
+  <data name="l48_4427" xml:space="preserve"><value>Đại Mãnh Hổ</value></data>
+  <data name="l48_4410" xml:space="preserve"><value>Xích Thi Thần Quân</value></data>
+  <data name="l48_4408" xml:space="preserve"><value>Thống Lãnh Mộc Bạt</value></data>
+  <data name="l48_4409" xml:space="preserve"><value>Mộc Bạt Yêu Thú</value></data>
+  <data name="l48_4406" xml:space="preserve"><value>Tiểu Mộc Bạt</value></data>
+  <data name="l48_4407" xml:space="preserve"><value>Mộc Bạt</value></data>
+  <data name="l45_4302" xml:space="preserve"><value>U Linh Quỷ Trảo</value></data>
+  <data name="l45_4315" xml:space="preserve"><value>Thanh Loa Sơn Đao Phủ</value></data>
+  <data name="l45_4316" xml:space="preserve"><value>Thanh Loa Sơn Thủ Vệ</value></data>
+  <data name="l45_4388" xml:space="preserve"><value>Mai Hoa Tinh</value></data>
+  <data name="l45_4389" xml:space="preserve"><value>Cương Thi</value></data>
+  <data name="l45_4387" xml:space="preserve"><value>Thanh Dực Phiên Phúc</value></data>
+  <data name="l45_4391" xml:space="preserve"><value>Thúy Điểu</value></data>
+  <data name="l44_4314" xml:space="preserve"><value>Thanh Loa Sơn Ảo Ma</value></data>
+  <data name="l44_4301" xml:space="preserve"><value>Sương Hồn</value></data>
+  <data name="l44_4307" xml:space="preserve"><value>Chiến Sĩ Băng Kiên</value></data>
+  <data name="l44_4547" xml:space="preserve"><value>Ngân Anh Thanh Loa Sơn Ảo Ma</value></data>
+  <data name="l41_4304" xml:space="preserve"><value>Băng Sương Tuyết Nhân</value></data>
+  <data name="l41_4311" xml:space="preserve"><value>Thanh Loa Sơn Tuần La</value></data>
+  <data name="l41_4312" xml:space="preserve"><value>Thanh Loa Sơn Ma Binh</value></data>
+  <data name="l40_5627" xml:space="preserve"><value>Thiết Diện Phật</value></data>
+  <data name="l40_5624" xml:space="preserve"><value>La Hiêu</value></data>
+  <data name="l40_5628" xml:space="preserve"><value>Hóa Cốt Lão Yêu</value></data>
+  <data name="l40_4546" xml:space="preserve"><value>Ngân Anh Ma Cung Trảo Nha</value></data>
+  <data name="l47_4399" xml:space="preserve"><value>Sơn Tiêu Chiến Sĩ</value></data>
+  <data name="l47_4398" xml:space="preserve"><value>Sơn Tiêu Tiên Phong</value></data>
+  <data name="l47_4405" xml:space="preserve"><value>Hỏa Phiến Tử Y Tiết</value></data>
+  <data name="l47_4404" xml:space="preserve"><value>Tam Ảnh Thần Quân</value></data>
+  <data name="l47_4401" xml:space="preserve"><value>Quỷ Sơn Tiêu</value></data>
+  <data name="l47_4400" xml:space="preserve"><value>Đạo Sĩ Sơn Tiêu</value></data>
+  <data name="l47_4403" xml:space="preserve"><value>Kẻ đột kích Kỳ Thạch</value></data>
+  <data name="l47_4402" xml:space="preserve"><value>Kỳ Thạch Thủ Vệ</value></data>
+  <data name="l47_4548" xml:space="preserve"><value>Ngân Anh Sơn Tiêu Chiến Sĩ</value></data>
+  <data name="l47_6816" xml:space="preserve"><value>Dạ Du Kiêu Thần Lôi Khải Long</value></data>
+  <data name="l1_3110" xml:space="preserve"><value>Tiểu Dã Trư</value></data>
+  <data name="l1_3310" xml:space="preserve"><value>Thực Hoa Thú</value></data>
+  <data name="l46_4393" xml:space="preserve"><value>Biến Dị Hắc Mã Hùng</value></data>
+  <data name="l46_4396" xml:space="preserve"><value>Hắc Mã Hùng Thủ Vệ</value></data>
+  <data name="l46_4397" xml:space="preserve"><value>Mã Hùng Thống Lĩnh</value></data>
+  <data name="l46_4394" xml:space="preserve"><value>Thất Hồn Hắc Mã Hùng</value></data>
+  <data name="l46_4395" xml:space="preserve"><value>Hắc Mã Hùng Tuần La</value></data>
+  <data name="l46_4733" xml:space="preserve"><value>Huyết Thụ Quỷ Linh</value></data>
+  <data name="l18_354" xml:space="preserve"><value>Dã La Vương</value></data>
+  <data name="l43_4306" xml:space="preserve"><value>Ma Hóa Tuyết Quái</value></data>
+  <data name="l43_4317" xml:space="preserve"><value>Ma Hóa Thủy Quái</value></data>
+  <data name="l43_4318" xml:space="preserve"><value>Ma Hóa Nễ Quái</value></data>
+  <data name="l10_347" xml:space="preserve"><value>Lân Hỏa</value></data>
+  <data name="l10_348" xml:space="preserve"><value>Oan Hồn</value></data>
+  <data name="l10_126" xml:space="preserve"><value>Thủ Lĩnh Cường Đạo</value></data>
+  <data name="l11_235" xml:space="preserve"><value>Biến Dị Trúc Diệp Thanh</value></data>
+  <data name="l11_234" xml:space="preserve"><value>Xà Vương Cảnh Vệ</value></data>
+  <data name="l11_117" xml:space="preserve"><value>Mãng Xà</value></data>
+  <data name="l17_352" xml:space="preserve"><value>Tùng Lâm Ngạc Ngư</value></data>
+  <data name="l15_350" xml:space="preserve"><value>Sơn Lâm Dã Lang</value></data>
+  <data name="l16_236" xml:space="preserve"><value>Xà Nhân Thủ Vệ</value></data>
+  <data name="l16_237" xml:space="preserve"><value>Xà Phỉ Tướng Quân</value></data>
+  <data name="l29_121" xml:space="preserve"><value>Kim Cang Võ Tăng</value></data>
+  <data name="l29_246" xml:space="preserve"><value>Thủ Vệ Ngụy Gia Thôn</value></data>
+  <data name="l28_123" xml:space="preserve"><value>Du Đức</value></data>
+  <data name="l28_245" xml:space="preserve"><value>Từ Vân Man Tăng</value></data>
+  <data name="l5_3119" xml:space="preserve"><value>Đại Huyết Tinh Linh</value></data>
+  <data name="l5_3411" xml:space="preserve"><value>Anh Vũ</value></data>
+  <data name="l5_3418" xml:space="preserve"><value>Đại Thục Linh</value></data>
+  <data name="l42_4313" xml:space="preserve"><value>Thanh Loa Sơn Yêu Nhân</value></data>
+  <data name="l42_4305" xml:space="preserve"><value>Nộ Hống Tuyết Nhân</value></data>
+  <data name="l20_356" xml:space="preserve"><value>Sơn Lâm Mộc Tu Quái</value></data>
+  <data name="l23_255" xml:space="preserve"><value>Đệ Tử Mao Thái</value></data>
+  <data name="l23_124" xml:space="preserve"><value>Từ Vân Tăng Binh</value></data>
+  <data name="l22_242" xml:space="preserve"><value>Ngụy Thanh Giả Mạo</value></data>
+  <data name="l22_249" xml:space="preserve"><value>Tùy Tùng Phi Tặc</value></data>
+  <data name="l24_122" xml:space="preserve"><value>Mao Thái</value></data>
+  <data name="l24_241" xml:space="preserve"><value>Hương Khách Kỳ Quái</value></data>
+  <data name="l27_244" xml:space="preserve"><value>Phỉ Đồ Nặc Danh</value></data>
+  <data name="l38_304" xml:space="preserve"><value>Khoáng Thạch Cự Nhân</value></data>
+  <data name="l38_305" xml:space="preserve"><value>Cao Sơn Dã Lang</value></data>
+  <data name="l38_302" xml:space="preserve"><value>Tây Phương Dã Ma</value></data>
+  <data name="l38_303" xml:space="preserve"><value>Dã Ma Hộ Vệ</value></data>
+  <data name="l4_3118" xml:space="preserve"><value>Huyết Tinh Linh</value></data>
+  <data name="l4_3313" xml:space="preserve"><value>Thủy Tinh Linh</value></data>
+  <data name="l4_3416" xml:space="preserve"><value>Ngũ Đài Hồn Phách</value></data>
+  <data name="l4_3417" xml:space="preserve"><value>Miêu Cương Hồn Phách</value></data>
+  <data name="l39_309" xml:space="preserve"><value>Tuyết Sơn Cự Nhân</value></data>
+  <data name="l39_308" xml:space="preserve"><value>Viễn Cổ Tuyết Nhân</value></data>
+  <data name="l39_307" xml:space="preserve"><value>Báo Tuyết</value></data>
+  <data name="l39_306" xml:space="preserve"><value>Tuyết Ưng</value></data>
+  <data name="l33_379" xml:space="preserve"><value>Thiết Hộ Vệ</value></data>
+  <data name="l33_189" xml:space="preserve"><value>Thiết Nhân</value></data>
+  <data name="l32_377" xml:space="preserve"><value>Nhiễm Tà Đào Thụ</value></data>
+  <data name="l32_376" xml:space="preserve"><value>Kim Đà Hộ Vệ</value></data>
+  <data name="l32_378" xml:space="preserve"><value>Tinh Anh Đào Thụ Yêu</value></data>
+  <data name="l32_190" xml:space="preserve"><value>Kim Đà</value></data>
+  <data name="l37_299" xml:space="preserve"><value>Đằng Tu Quái</value></data>
+  <data name="l37_301" xml:space="preserve"><value>Tuyết Sơn Phi Xà</value></data>
+  <data name="l37_300" xml:space="preserve"><value>Lâm Chưởng Hắc Hùng</value></data>
+  <data name="l34_191" xml:space="preserve"><value>Ngạc Ngư</value></data>
+  <data name="l34_192" xml:space="preserve"><value>Xuyên Sơn Giáp</value></data>
+  <data name="l34_196" xml:space="preserve"><value>Thiết Cự Nhân</value></data>
+  <data name="l34_380" xml:space="preserve"><value>Hồng Hoa Hộ Vệ</value></data>
+  <data name="l34_381" xml:space="preserve"><value>Thần Ngạc Thủ Vệ</value></data>
+  <data name="l31_188" xml:space="preserve"><value>Đào Hoa Yêu</value></data>
+  <data name="l31_185" xml:space="preserve"><value>Thiết Thú</value></data>
+  <data name="l31_186" xml:space="preserve"><value>Đào Tinh</value></data>
+  <data name="l36_298" xml:space="preserve"><value>Thốc Thứu Hộ Vệ</value></data>
+  <data name="l36_295" xml:space="preserve"><value>Thực Hủ Ngạc Ngư</value></data>
+  <data name="l36_296" xml:space="preserve"><value>Hồng Đầu Thốc Thứu</value></data>
+  <data name="l36_297" xml:space="preserve"><value>Thủ Lĩnh Thốc Thứu</value></data>
+  <data name="l35_293" xml:space="preserve"><value>Tây Vực Liệt Khuyển</value></data>
+  <data name="l35_292" xml:space="preserve"><value>Tây Vực Yêu Nhân</value></data>
+  <data name="l35_294" xml:space="preserve"><value>Tây Vự Ma Tăng</value></data>
+  <data name="l35_198" xml:space="preserve"><value>Phi Long Sư Thái</value></data>
+  <data name="l35_193" xml:space="preserve"><value>Hỏa Thạch Quái</value></data>
+  <data name="l35_194" xml:space="preserve"><value>Thần Ngạc</value></data>
+  <data name="l35_195" xml:space="preserve"><value>Hắc Thạch Quái</value></data>
+  <data name="l35_197" xml:space="preserve"><value>Hồng Hoa Bà Bà Giả Mạo</value></data>
+  <data name="l35_383" xml:space="preserve"><value>Hắc Thạch Hộ Vệ</value></data>
+  <data name="l3_3312" xml:space="preserve"><value>Lôi Công Đằng</value></data>
+  <data name="l40_310" xml:space="preserve"><value>Tuyết Sơn Cường Đạo</value></data>
+  <data name="l40_311" xml:space="preserve"><value>Thanh Viễn Tự Yêu Tăng</value></data>
+  <data name="l40_312" xml:space="preserve"><value>Phạm Nã Gia Âm Nhị</value></data>
+  <data name="l40_313" xml:space="preserve"><value>Yêu Tăng Hộ Vệ</value></data>
+  <data name="l40_314" xml:space="preserve"><value>Ma Cung Trảo Nha</value></data>
+  <data name="l2_3413" xml:space="preserve"><value>Tiểu Thụ Linh</value></data>
+  <data name="l2_3113" xml:space="preserve"><value>Sơn Viên</value></data>
+  <data name="l58_6814" xml:space="preserve"><value>Thiết Chưởng Tiên Huống Danh Kiệt</value></data>
+  <data name="l58_4921" xml:space="preserve"><value>Tinh Anh Kinh Cốc Thú</value></data>
+  <data name="l58_4603" xml:space="preserve"><value>Loa Ty Loan Ngục Tốt</value></data>
+  <data name="l58_4602" xml:space="preserve"><value>Loa Ty Loan Thủ Vệ</value></data>
+  <data name="l58_4605" xml:space="preserve"><value>Phích Lịch Hỏa - Lữ Tam</value></data>
+  <data name="l58_4604" xml:space="preserve"><value>Thống Lãnh Ngục Tốt Loa Ty Loan</value></data>
+  <data name="l54_4588" xml:space="preserve"><value>Ngũ Hỏa Phong - Thôi Thiên Thụ</value></data>
+  <data name="l54_4586" xml:space="preserve"><value>Tiểu Tốt Trần Gia Trang</value></data>
+  <data name="l54_4587" xml:space="preserve"><value>Gia Tướng Trần Gia Trang</value></data>
+  <data name="l54_4585" xml:space="preserve"><value>Binh Lính Trần Gia Trang</value></data>
+  <data name="l59_4608" xml:space="preserve"><value>Hỏa Liệt Tổ Sư Môn Nhân</value></data>
+  <data name="l59_4606" xml:space="preserve"><value>Ma Hóa Thôn Dân</value></data>
+  <data name="l59_4607" xml:space="preserve"><value>Miêu Cương Giáng Đầu Sư</value></data>
+  <data name="l57_4598" xml:space="preserve"><value>Lữ Thôn Hộ Vệ</value></data>
+  <data name="l57_4599" xml:space="preserve"><value>Lữ Thôn Tinh Binh</value></data>
+  <data name="l57_4600" xml:space="preserve"><value>Lữ Thôn Bảo Tiêu</value></data>
+  <data name="l57_4601" xml:space="preserve"><value>Hồ Ly Kim Đầu - Lữ Tứ</value></data>
+  <data name="l57_6813" xml:space="preserve"><value>Ngọc Diện Chân Nhân Liệt Hà</value></data>
+  <data name="l50_6815" xml:space="preserve"><value>Thảo Thượng Phi Lâm Đồng</value></data>
+  <data name="l50_4734" xml:space="preserve"><value>Lịch Quỷ Cương Thi</value></data>
+  <data name="l50_4571" xml:space="preserve"><value>Đồ Nhạc</value></data>
+  <data name="l50_4570" xml:space="preserve"><value>Thanh Loa Sơn Thích Khách</value></data>
+  <data name="l50_4568" xml:space="preserve"><value>Thanh Loa Sơn Truy Tung Giả</value></data>
+  <data name="l50_4569" xml:space="preserve"><value>Thanh Loa Sơn Yêu Nhân</value></data>
+  <data name="l55_4589" xml:space="preserve"><value>Lữ Thôn Mật Thám</value></data>
+  <data name="l55_4592" xml:space="preserve"><value>Đại Cương Nha Ngạc Ngư</value></data>
+  <data name="l55_4593" xml:space="preserve"><value>Đại Hùng Hổ</value></data>
+  <data name="l55_4590" xml:space="preserve"><value>Dũng Sĩ Lữ Thôn</value></data>
+  <data name="l56_4595" xml:space="preserve"><value>Hãn Phỉ Hung Hãn</value></data>
+  <data name="l56_4594" xml:space="preserve"><value>Đạo Tặc Hung Hãn</value></data>
+  <data name="l56_4597" xml:space="preserve"><value>Phỉ Đầu Hộ Vệ</value></data>
+  <data name="l56_4596" xml:space="preserve"><value>Phỉ Đầu Hung Hãn</value></data>
+  <data name="l56_4736" xml:space="preserve"><value>Phỉ Đồ</value></data>
+  <data name="l56_6057" xml:space="preserve"><value>Ngân Anh Hoang Dã Hãn Phỉ</value></data>
+  <data name="l53_4581" xml:space="preserve"><value>Trần Gia Gia Đinh</value></data>
+  <data name="l53_4583" xml:space="preserve"><value>Hào Nô</value></data>
+  <data name="l53_4582" xml:space="preserve"><value>Trần Gia Giáo Đầu</value></data>
+  <data name="l29_4543" xml:space="preserve"><value>Ngân Anh Kim Cang Võ Tăng</value></data>
+  <data name="l29_5522" xml:space="preserve"><value>Huyết Biến Hình Trùng</value></data>
+  <data name="l51_4574" xml:space="preserve"><value>Kinh Cúc Thú</value></data>
+  <data name="l51_4575" xml:space="preserve"><value>Dị Hóa Kinh Cúc Thú</value></data>
+  <data name="l51_4572" xml:space="preserve"><value>Đằng Tu Quái</value></data>
+  <data name="l28_5526" xml:space="preserve"><value>Lữ Thử</value></data>
+  <data name="l28_5520" xml:space="preserve"><value>Kiếm Linh Thủ Vệ</value></data>
+  <data name="l28_5521" xml:space="preserve"><value>Hắc Thổ Sơn Quái</value></data>
+  <data name="l28_4919" xml:space="preserve"><value>Tinh Anh Kim Nhu</value></data>
+  <data name="l52_4577" xml:space="preserve"><value>Tương Giang Ngư Phu</value></data>
+  <data name="l52_4576" xml:space="preserve"><value>Lộ Bá</value></data>
+  <data name="l52_4579" xml:space="preserve"><value>Địa Bĩ</value></data>
+  <data name="l52_4578" xml:space="preserve"><value>Tương Giang Thổ Phỉ</value></data>
+  <data name="l52_4580" xml:space="preserve"><value>Ác Khất Cái</value></data>
+  <data name="l21_5190" xml:space="preserve"><value>Tứ Môn Sơn Ác Hán</value></data>
+  <data name="l9_70" xml:space="preserve"><value>Vô My Yêu Nữ</value></data>
+  <data name="l8_60" xml:space="preserve"><value>Cường Mã Tặc</value></data>
+  <data name="l10_8" xml:space="preserve"><value>Trúc Lâm Xà Vương</value></data>
+  <data name="l14_9" xml:space="preserve"><value>Xà Thủ Tạp Dịch</value></data>
+  <data name="l11_6" xml:space="preserve"><value>Trúc Diệp Thanh</value></data>
+  <data name="l5_61" xml:space="preserve"><value>Lưu Khấu</value></data>
+  <data name="l3_76" xml:space="preserve"><value>Kim Tiền Báo</value></data>
+  <data name="l7_63" xml:space="preserve"><value>Siêu Mã Tặc</value></data>
+  <data name="l6_62" xml:space="preserve"><value>Siêu Lưu Khấu</value></data>
+  <data name="l27_5514" xml:space="preserve"><value>Sơn Kê</value></data>
+  <data name="l27_5519" xml:space="preserve"><value>Sam Lâm Tiểu Yêu</value></data>
+  <data name="l27_5525" xml:space="preserve"><value>Thụ Trùng</value></data>
+  <data name="l26_5524" xml:space="preserve"><value>Thủy Quái</value></data>
+  <data name="l26_5518" xml:space="preserve"><value>Quái Khiết</value></data>
+  <data name="l26_4542" xml:space="preserve"><value>Ngân Anh Thái Hoa Tặc</value></data>
+  <data name="l69_5091" xml:space="preserve"><value>Băng Tinh Tà Anh</value></data>
+  <data name="l69_5090" xml:space="preserve"><value>Ma Môn Đấu Sĩ</value></data>
+  <data name="l69_5092" xml:space="preserve"><value>Ma Môn Vu Sư</value></data>
+  <data name="l69_5088" xml:space="preserve"><value>Ngưng Huyết Đao Khách</value></data>
+  <data name="l69_5089" xml:space="preserve"><value>Xích Sắc Man Ngưu</value></data>
+  <data name="l69_5107" xml:space="preserve"><value>Lôi Trác Tử</value></data>
+  <data name="l69_5106" xml:space="preserve"><value>Hồng Trường Báo</value></data>
+  <data name="l68_5465" xml:space="preserve"><value>Địa Ngục Diệm Ma</value></data>
+  <data name="l68_5085" xml:space="preserve"><value>Cự Hình Ngô Công Nhân</value></data>
+  <data name="l68_5084" xml:space="preserve"><value>Bát Tý Ngô Công Nhân</value></data>
+  <data name="l68_5086" xml:space="preserve"><value>Trường Tý Ma Tộc Trưởng</value></data>
+  <data name="l68_5081" xml:space="preserve"><value>Vu Cổ Nô Tà Ác</value></data>
+  <data name="l68_5080" xml:space="preserve"><value>Mãng Cổ Chu Thiềm</value></data>
+  <data name="l68_5083" xml:space="preserve"><value>Thiên Nguyên U Ảo Cổ</value></data>
+  <data name="l68_5079" xml:space="preserve"><value>Tiểu Trường Tý Ma</value></data>
+  <data name="l68_5104" xml:space="preserve"><value>Trịnh Nguyên Quy</value></data>
+  <data name="l68_5105" xml:space="preserve"><value>Động Huyền Tiên Bà</value></data>
+  <data name="l68_5116" xml:space="preserve"><value>Xích Chu Noãn</value></data>
+  <data name="l68_5137" xml:space="preserve"><value>Tiên Chi</value></data>
+  <data name="l68_6059" xml:space="preserve"><value>Ngân Anh Vu Cổ Nô</value></data>
+  <data name="l65_4999" xml:space="preserve"><value>Ngũ Đài Phái Bang Chúng</value></data>
+  <data name="l65_5000" xml:space="preserve"><value>Ngũ Đài Phái Lực Sĩ</value></data>
+  <data name="l65_5001" xml:space="preserve"><value>Chu Hồng</value></data>
+  <data name="l65_5003" xml:space="preserve"><value>Sư Tử Thiên Vương Long Hỏa</value></data>
+  <data name="l65_5005" xml:space="preserve"><value>Linh Châu Tử</value></data>
+  <data name="l65_5006" xml:space="preserve"><value>Bách Niên Thụ Tinh</value></data>
+  <data name="l65_5007" xml:space="preserve"><value>Huyền Hỏa Hùng Sư</value></data>
+  <data name="l65_5009" xml:space="preserve"><value>Ma Kim Lang Kỵ</value></data>
+  <data name="l65_5420" xml:space="preserve"><value>Tinh Nhuệ Huyền Hỏa Hùng Sư</value></data>
+  <data name="l64_4990" xml:space="preserve"><value>Cửu Vĩ Ngân Hồ</value></data>
+  <data name="l64_4991" xml:space="preserve"><value>Huyết Phiên Phúc</value></data>
+  <data name="l64_4992" xml:space="preserve"><value>Tanh Hồng Độc Khiết</value></data>
+  <data name="l64_4993" xml:space="preserve"><value>Bách Man Sơn Nhập Môn Đệ Tử</value></data>
+  <data name="l64_4994" xml:space="preserve"><value>Thạch Tượng Quái</value></data>
+  <data name="l64_4998" xml:space="preserve"><value>Hắc Phong Lão Yêu</value></data>
+  <data name="l67_5075" xml:space="preserve"><value>Minh Phủ Đạo Trưởng</value></data>
+  <data name="l67_5071" xml:space="preserve"><value>Phù Chú Nữ Yêu</value></data>
+  <data name="l67_5070" xml:space="preserve"><value>Lục Mao Tam Đầu Khuyển</value></data>
+  <data name="l67_5073" xml:space="preserve"><value>Tiên Thiên Phong Linh</value></data>
+  <data name="l67_5072" xml:space="preserve"><value>Quỷ Phù Thiên Sư</value></data>
+  <data name="l67_5078" xml:space="preserve"><value>Quỷ Tử Tinh Ma</value></data>
+  <data name="l67_5069" xml:space="preserve"><value>Kim Châm Thánh Nữ</value></data>
+  <data name="l67_5103" xml:space="preserve"><value>Sử Lệ</value></data>
+  <data name="l67_5102" xml:space="preserve"><value>Sư Văn Cung</value></data>
+  <data name="l66_5065" xml:space="preserve"><value>Nam Man Cung Tiễn Thủ</value></data>
+  <data name="l66_5064" xml:space="preserve"><value>Điền Tây Võ Sĩ</value></data>
+  <data name="l66_5067" xml:space="preserve"><value>Độc Long Thị Vệ</value></data>
+  <data name="l66_5063" xml:space="preserve"><value>Ô Kim Hắc Sa Thú</value></data>
+  <data name="l66_5062" xml:space="preserve"><value>Điền Tây Sĩ Binh</value></data>
+  <data name="l66_5100" xml:space="preserve"><value>Tiết Bình</value></data>
+  <data name="l61_4969" xml:space="preserve"><value>Phỉ Bang</value></data>
+  <data name="l61_4971" xml:space="preserve"><value>Ô Đà</value></data>
+  <data name="l61_4970" xml:space="preserve"><value>Kim Giác Đại Vương Ô La Bảo</value></data>
+  <data name="l60_4735" xml:space="preserve"><value>Gian Dương Đại Phỉ</value></data>
+  <data name="l60_4972" xml:space="preserve"><value>Xạ</value></data>
+  <data name="l60_4968" xml:space="preserve"><value>Bạo Đồ</value></data>
+  <data name="l63_4986" xml:space="preserve"><value>Cô Mộc Quái</value></data>
+  <data name="l63_4987" xml:space="preserve"><value>Yêu Khí</value></data>
+  <data name="l63_4984" xml:space="preserve"><value>Bách Man Sơn Địa Tinh</value></data>
+  <data name="l63_4985" xml:space="preserve"><value>Linh Chi Tiên</value></data>
+  <data name="l63_4980" xml:space="preserve"><value>Tứ Môn Sơn Ác Hán</value></data>
+  <data name="l63_4981" xml:space="preserve"><value>Tứ Môn Sơn Tu Sĩ</value></data>
+  <data name="l63_4989" xml:space="preserve"><value>Hươu Cửu Sắc</value></data>
+  <data name="l38_5622" xml:space="preserve"><value>La Hiêu Bộ Chúng</value></data>
+  <data name="l38_5623" xml:space="preserve"><value>Thực Hụ Cự Tích</value></data>
+  <data name="l62_6058" xml:space="preserve"><value>Ngân Anh Ngũ Đài Sơn Lực Sĩ</value></data>
+  <data name="l62_4976" xml:space="preserve"><value>Bách Man Sơn Bố Y Đệ Tử</value></data>
+  <data name="l62_4977" xml:space="preserve"><value>Ngân Giác Đại Vương Hải La Bố</value></data>
+  <data name="l39_5625" xml:space="preserve"><value>Cửu U Hành Giả</value></data>
+  <data name="l39_5626" xml:space="preserve"><value>Khô Cốt Ma</value></data>
+  <data name="l33_4544" xml:space="preserve"><value>Ngân Anh Thiết Nhân</value></data>
+  <data name="l33_5614" xml:space="preserve"><value>Điêu Tượng Yêu Biến</value></data>
+  <data name="l33_5615" xml:space="preserve"><value>Tế Sư Nha Nhất Tộc</value></data>
+  <data name="l30_5523" xml:space="preserve"><value>Tê Vân Đạo Sĩ</value></data>
+  <data name="l30_5533" xml:space="preserve"><value>Liễu Yến Nương</value></data>
+  <data name="l32_5613" xml:space="preserve"><value>Nha Nhất Tộc Tuần Du Giả</value></data>
+  <data name="l32_5612" xml:space="preserve"><value>Chiến Sĩ Nha Nhất Tộc</value></data>
+  <data name="l9_210" xml:space="preserve"><value>Cường Đạo Phỉ Binh</value></data>
+  <data name="l9_223" xml:space="preserve"><value>Cường Đạo</value></data>
+  <data name="l9_222" xml:space="preserve"><value>Lưu Phỉ</value></data>
+  <data name="l9_345" xml:space="preserve"><value>Thụ Mê Nam Nhân</value></data>
+  <data name="l9_346" xml:space="preserve"><value>Oán Linh</value></data>
+  <data name="l9_125" xml:space="preserve"><value>Cường Đạo Hãn Phỉ</value></data>
+  <data name="l8_341" xml:space="preserve"><value>Thủ Lĩnh Mã Tặc</value></data>
+  <data name="l8_342" xml:space="preserve"><value>Sứ Giả Vô My</value></data>
+  <data name="l8_228" xml:space="preserve"><value>Phi Xà</value></data>
+  <data name="l8_227" xml:space="preserve"><value>Sài Lang</value></data>
+  <data name="l8_224" xml:space="preserve"><value>Ác Quỷ Hung Linh</value></data>
+  <data name="l8_221" xml:space="preserve"><value>Hắc Báo</value></data>
+  <data name="l37_4545" xml:space="preserve"><value>Ngân Anh Lâm Chưởng Hắc Hùng</value></data>
+  <data name="l37_5621" xml:space="preserve"><value>Hư Linh</value></data>
+  <data name="l18_95" xml:space="preserve"><value>Hắc Thần Sơn Tướng</value></data>
+  <data name="l18_79" xml:space="preserve"><value>Hắc Thần Thủ Vệ</value></data>
+  <data name="l18_86" xml:space="preserve"><value>Đại Dã La</value></data>
+  <data name="l18_16" xml:space="preserve"><value>Sát Huyết Hồn</value></data>
+  <data name="l18_25" xml:space="preserve"><value>Quỷ Phong Yêu Đạo</value></data>
+  <data name="l19_74" xml:space="preserve"><value>Tiểu Hổ</value></data>
+  <data name="l19_17" xml:space="preserve"><value>Oán Quỷ</value></data>
+  <data name="l10_72" xml:space="preserve"><value>Mãnh Hỏa Đạo Trưởng</value></data>
+  <data name="l10_45" xml:space="preserve"><value>Đệ Tử Xan Hà Đại Sư</value></data>
+  <data name="l13_78" xml:space="preserve"><value>Hung Hãn Sơn Dân</value></data>
+  <data name="l14_93" xml:space="preserve"><value>Tiểu Yêu Đạo Hà Hưng</value></data>
+  <data name="l14_85" xml:space="preserve"><value>Tiểu Dã La</value></data>
+  <data name="l11_24" xml:space="preserve"><value>Tiên Linh Ngô Công</value></data>
+  <data name="l11_14" xml:space="preserve"><value>Chí Mạng Ngô Công</value></data>
+  <data name="l11_13" xml:space="preserve"><value>Phi Ngô Công</value></data>
+  <data name="l12_73" xml:space="preserve"><value>Độc Đăng</value></data>
+  <data name="l12_77" xml:space="preserve"><value>Nam Sơn Dân</value></data>
+  <data name="l17_15" xml:space="preserve"><value>Quỷ Hỏa</value></data>
+  <data name="l15_11" xml:space="preserve"><value>Xà Thủ Bộ Đầu</value></data>
+  <data name="l16_12" xml:space="preserve"><value>Đầu Mục Xà Phỉ</value></data>
+  <data name="l16_88" xml:space="preserve"><value>Tiểu Kim Nhu</value></data>
+  <data name="l28_59" xml:space="preserve"><value>Tần Lãng</value></data>
+  <data name="l28_68" xml:space="preserve"><value>Phong Trần Nữ Tử</value></data>
+  <data name="l28_69" xml:space="preserve"><value>Dương Hoa</value></data>
+  <data name="l28_35" xml:space="preserve"><value>Xích Diễm Đạo Nhân</value></data>
+  <data name="l28_33" xml:space="preserve"><value>Tiết Mãng Xà</value></data>
+  <data name="l5_216" xml:space="preserve"><value>Tiểu Ma Cô</value></data>
+  <data name="l5_217" xml:space="preserve"><value>Đại Ma Cô</value></data>
+  <data name="l21_28" xml:space="preserve"><value>Phỉ Đồ</value></data>
+  <data name="l20_19" xml:space="preserve"><value>Sơn Tinh</value></data>
+  <data name="l20_18" xml:space="preserve"><value>Ác Quỷ</value></data>
+  <data name="l20_22" xml:space="preserve"><value>Dã Thố</value></data>
+  <data name="l20_21" xml:space="preserve"><value>Độc Ma Cô</value></data>
+  <data name="l23_27" xml:space="preserve"><value>Thái Hoa Tặc</value></data>
+  <data name="l23_26" xml:space="preserve"><value>Dã Lang</value></data>
+  <data name="l23_20" xml:space="preserve"><value>Tà Hoa Thiếu Gia</value></data>
+  <data name="l23_23" xml:space="preserve"><value>Hắc Y Tặc</value></data>
+  <data name="l23_30" xml:space="preserve"><value>Ác Hòa Thượng</value></data>
+  <data name="l23_32" xml:space="preserve"><value>Trương Lượng</value></data>
+  <data name="l22_31" xml:space="preserve"><value>Kim Quang Đỉnh</value></data>
+  <data name="l24_37" xml:space="preserve"><value>Kim Tằm Bách Cổ Độc</value></data>
+  <data name="l24_56" xml:space="preserve"><value>Long Phi</value></data>
+  <data name="l24_90" xml:space="preserve"><value>Lục Bào Lão Tổ</value></data>
+  <data name="l4_202" xml:space="preserve"><value>Tiểu Lang</value></data>
+  <data name="l4_119" xml:space="preserve"><value>Mãnh Quỷ</value></data>
+  <data name="l30_38" xml:space="preserve"><value>Tri Phi Thiền Sư</value></data>
+  <data name="l32_75" xml:space="preserve"><value>Mãnh Hổ</value></data>
+  <data name="l3_118" xml:space="preserve"><value>Hoàng Lang</value></data>
+  <data name="l3_201" xml:space="preserve"><value>Tiểu Dã Thố</value></data>
+  <data name="l2_370" xml:space="preserve"><value>Tiểu Xuyên Sơn Giáp</value></data>
+  <data name="l7_220" xml:space="preserve"><value>Tiểu Hắc Báo</value></data>
+  <data name="l7_226" xml:space="preserve"><value>U Linh</value></data>
+  <data name="l7_340" xml:space="preserve"><value>Chiến Lang</value></data>
+  <data name="l6_336" xml:space="preserve"><value>Chiến Mã</value></data>
+  <data name="l6_203" xml:space="preserve"><value>Lang Vương Thị Vệ</value></data>
+  <data name="l6_204" xml:space="preserve"><value>Tinh Anh Lang Vương</value></data>
+  <data name="l6_219" xml:space="preserve"><value>Tiểu Báo</value></data>
+  <data name="l6_218" xml:space="preserve"><value>Tiểu Song Đầu Xà</value></data>
+  <data name="l34_5617" xml:space="preserve"><value>Cô Lâu Quái</value></data>
+  <data name="l31_4640" xml:space="preserve"><value>Niên Thú</value></data>
+  <data name="l31_5611" xml:space="preserve"><value>Thi Trùng</value></data>
+  <data name="l36_5650" xml:space="preserve"><value>Đao Hồn</value></data>
+  <data name="l35_5638" xml:space="preserve"><value>Tà Quang Cầu</value></data>
+  <data name="l35_5639" xml:space="preserve"><value>Tà Quang Cầu</value></data>
+  <data name="l35_5618" xml:space="preserve"><value>Quỷ Đầu Binh</value></data>
+  <data name="l35_5619" xml:space="preserve"><value>Tử Linh</value></data>
+  <data name="l4_2" xml:space="preserve"><value>Đại Lang</value></data>
+  <data name="l6_5" xml:space="preserve"><value>Kim Giác Mãng Xà</value></data>
+  <data name="l6_7" xml:space="preserve"><value>Song Thân Xà</value></data>
+  </root>
